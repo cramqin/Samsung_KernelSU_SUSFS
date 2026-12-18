@@ -317,6 +317,7 @@ jobs:
           path: |
             ./AnyKernel3/**
           compression-level: 9
+          retention-days: 7
       
       - name: Scan and collect patch rejects
         if: ${{ always() }}
